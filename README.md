@@ -1,40 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+## Descrição do Projeto
 
-## Getting Started
+Uma aplicação web de carteira digital que permite aos usuários realizar transferências, depósitos.
+Utilizei uma fake Api simplês junto ao localStorage parra manter os dados enquanto rodo a aplicação
 
-First, run the development server:
+## Funcionalidades
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Registro e login de usuários
+Autenticação via JWT
+Proteção de rotas
+Persistência de sessão
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Frontend
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+Next.js 14 - Framework React
+TypeScript - Tipagem estática
+Tailwind CSS - Estilização
+React Hooks - Gerenciamento de estado
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+## Backend (Fake API)
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+Next.js API Routes
+JWT - Autenticação
+localStorage - Persistência de dados
+State Manager - Gerenciamento de estado global
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Ferramentas
 
-## Learn More
+ESLint
+TypeScript
 
-To learn more about Next.js, take a look at the following resources:
+## Modo de uso
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+Apenas utilizar o Npm run Dev utilizando a porta http://localhost:3000 ou outra de preferencia
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Fluxo
 
-## Deploy on Vercel
+Usuário → Formulário → API Route → State Manager → localStorage → Atualização UI
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Objetivo do Projeto
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+Demonstrar habilidades em desenvolvimento com foco em usabilidade, arquitetura limpa e boas práticas de código
+
+Data de Entrega: [04/10/2025]
+
+Desenvolvedor: [Juan de Freitas Santos Silva]
+Email: [juan.defreitas20@gmail.com]
+LinkedIn: [https://www.linkedin.com/in/juan-freitas-a28b70186/]
